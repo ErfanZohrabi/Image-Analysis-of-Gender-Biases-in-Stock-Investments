@@ -1,0 +1,12 @@
+BRAND AGGREGATION METADATA
+============================================================
+
+Aggregation methods: mean, median, trimmed_mean
+Bootstrap samples: 1000
+Confidence level: 0.95
+Total brands: 20
+
+Gender classification:
+gender_class
+neutral    20
+Name: count, dtype: int64

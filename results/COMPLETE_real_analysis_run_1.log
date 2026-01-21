@@ -1,0 +1,259 @@
+/cryptography/Image Analysis Gender Biases Stock Investments/venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+======================================================================
+REAL ADIMAGENET ANALYSIS - ACTUAL ADVERTISING IMAGES
+======================================================================
+
+[1/6] Loading REAL AdImageNet Dataset...
+Loading dataset: PeterBrendan/AdImageNet (split: train)
+✓ Dataset loaded successfully
+  Number of samples: 9003
+✓ AdImageNet loaded successfully!
+
+Dataset Profile:
+
+============================================================
+DATASET PROFILING
+============================================================
+Error loading dataset: 0
+Attempting streaming mode...
+
+[2/6] Initializing CLIP Classifier...
+Loading CLIP model: openai/clip-vit-base-patch32
+Device: cpu
+✓ Model loaded successfully
+Prompts:
+  1. an advertisement for a masculine brand
+  2. an advertisement for a feminine brand
+  3. an advertisement for a gender-neutral brand
+
+[3/6] Processing REAL Advertising Images...
+  Analyzing 1000 real advertisements...
+  ✓ Loaded 1000 real ad images
+  Running CLIP classification on real ads...
+
+Processing images:   0%|          | 0/32 [00:00<?, ?it/s]/Users/erfan/Desktop/EZ/coding/cryptography/Image Analysis Gender Biases Stock Investments/venv/lib/python3.9/site-packages/PIL/Image.py:1047: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+
+Processing images:   3%|▎         | 1/32 [00:00<00:16,  1.85it/s]
+Processing images:   6%|▋         | 2/32 [00:00<00:13,  2.23it/s]
+Processing images:   9%|▉         | 3/32 [00:01<00:11,  2.52it/s]
+Processing images:  12%|█▎        | 4/32 [00:01<00:11,  2.38it/s]
+Processing images:  16%|█▌        | 5/32 [00:02<00:10,  2.53it/s]
+Processing images:  19%|█▉        | 6/32 [00:02<00:10,  2.47it/s]
+Processing images:  22%|██▏       | 7/32 [00:02<00:10,  2.49it/s]
+Processing images:  25%|██▌       | 8/32 [00:03<00:09,  2.55it/s]
+Processing images:  28%|██▊       | 9/32 [00:03<00:09,  2.52it/s]
+Processing images:  31%|███▏      | 10/32 [00:04<00:08,  2.57it/s]
+Processing images:  34%|███▍      | 11/32 [00:04<00:07,  2.69it/s]
+Processing images:  38%|███▊      | 12/32 [00:04<00:07,  2.69it/s]
+Processing images:  41%|████      | 13/32 [00:05<00:07,  2.67it/s]
+Processing images:  44%|████▍     | 14/32 [00:05<00:06,  2.70it/s]
+Processing images:  47%|████▋     | 15/32 [00:06<00:07,  2.24it/s]
+Processing images:  50%|█████     | 16/32 [00:06<00:07,  2.16it/s]
+Processing images:  53%|█████▎    | 17/32 [00:06<00:06,  2.27it/s]
+Processing images:  56%|█████▋    | 18/32 [00:07<00:05,  2.33it/s]
+Processing images:  59%|█████▉    | 19/32 [00:07<00:05,  2.43it/s]
+Processing images:  62%|██████▎   | 20/32 [00:08<00:05,  2.34it/s]
+Processing images:  66%|██████▌   | 21/32 [00:08<00:04,  2.22it/s]
+Processing images:  69%|██████▉   | 22/32 [00:09<00:04,  2.30it/s]
+Processing images:  72%|███████▏  | 23/32 [00:09<00:03,  2.27it/s]
+Processing images:  75%|███████▌  | 24/32 [00:10<00:03,  2.29it/s]
+Processing images:  78%|███████▊  | 25/32 [00:10<00:03,  2.29it/s]
+Processing images:  81%|████████▏ | 26/32 [00:10<00:02,  2.29it/s]
+Processing images:  84%|████████▍ | 27/32 [00:11<00:02,  2.43it/s]
+Processing images:  88%|████████▊ | 28/32 [00:11<00:01,  2.44it/s]
+Processing images:  91%|█████████ | 29/32 [00:12<00:01,  2.42it/s]
+Processing images:  94%|█████████▍| 30/32 [00:12<00:00,  2.47it/s]
+Processing images:  97%|█████████▋| 31/32 [00:12<00:00,  2.58it/s]
+Processing images: 100%|██████████| 32/32 [00:13<00:00,  2.84it/s]
+Processing images: 100%|██████████| 32/32 [00:13<00:00,  2.45it/s]
+
+✓ Classified 1000 real advertisements
+  Mean gender score: -0.148
+  Score std: 0.419
+  Score range: [-0.985, 0.938]
+
+[4/6] Extracting Brand Metadata...
+
+Extracting metadata...
+  Processed 1000/1000 samples...
+✓ Metadata extracted: 1000 records
+  ✓ Extracted metadata for 1000 items
+  Available fields: ['text', 'dimensions', 'sample_id']
+  Warning: No brand field in metadata, using image IDs
+
+[5/6] Running Bias Audit on Real Advertisements...
+  Face blur test (100 real ads)...
+
+============================================================
+FACE BLUR TEST
+============================================================
+Testing 100 images with blur kernel=99
+
+[1/2] Getting original predictions...
+
+Processing images:   0%|          | 0/4 [00:00<?, ?it/s]cryptography/Image Analysis Gender Biases Stock Investments/venv/lib/python3.9/site-packages/PIL/Image.py:1047: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+
+Processing images:  25%|██▌       | 1/4 [00:00<00:01,  2.45it/s]
+Processing images:  50%|█████     | 2/4 [00:00<00:00,  2.52it/s]
+Processing images:  75%|███████▌  | 3/4 [00:01<00:00,  2.59it/s]
+Processing images: 100%|██████████| 4/4 [00:01<00:00,  3.65it/s]
+Processing images: 100%|██████████| 4/4 [00:01<00:00,  3.14it/s]
+
+[2/2] Getting predictions on center-blurred images...
+
+Processing images:   0%|          | 0/4 [00:00<?, ?it/s]
+Processing images:  25%|██▌       | 1/4 [00:00<00:01,  2.98it/s]
+Processing images:  50%|█████     | 2/4 [00:00<00:00,  2.95it/s]
+Processing images:  75%|███████▌  | 3/4 [00:01<00:00,  2.49it/s]
+Processing images: 100%|██████████| 4/4 [00:01<00:00,  3.23it/s]
+
+============================================================
+RESULTS:
+  Mean absolute difference: 0.200
+  RMSE: 0.266
+  Correlation: 0.771
+============================================================
+  Grayscale test (100 real ads)...
+
+============================================================
+GRAYSCALE TEST
+============================================================
+Testing 100 images
+
+[1/2] Getting predictions on color images...
+
+Processing images:   0%|          | 0/4 [00:00<?, ?it/s]cryptography/Image Analysis Gender Biases Stock Investments/venv/lib/python3.9/site-packages/PIL/Image.py:1047: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+
+Processing images:  25%|██▌       | 1/4 [00:00<00:01,  2.87it/s]
+Processing images:  50%|█████     | 2/4 [00:00<00:00,  2.57it/s]
+Processing images:  75%|███████▌  | 3/4 [00:01<00:00,  2.67it/s]
+Processing images: 100%|██████████| 4/4 [00:01<00:00,  3.73it/s]
+Processing images: 100%|██████████| 4/4 [00:01<00:00,  3.26it/s]
+
+[2/2] Getting predictions on grayscale images...
+
+Processing images:   0%|          | 0/4 [00:00<?, ?it/s]
+Processing images:  25%|██▌       | 1/4 [00:00<00:01,  2.78it/s]
+Processing images:  50%|█████     | 2/4 [00:00<00:00,  2.55it/s]
+Processing images:  75%|███████▌  | 3/4 [00:01<00:00,  2.63it/s]
+Processing images: 100%|██████████| 4/4 [00:01<00:00,  3.24it/s]
+
+============================================================
+RESULTS:
+  Mean absolute difference: 0.129
+  RMSE: 0.183
+  Correlation: 0.911
+============================================================
+  Generating visualizations...
+
+✓ Visualizations saved to /cryptography/Image Analysis Gender Biases Stock Investments/results/audit_reports
+
+✓ Report saved to results/audit_reports/real_adimagenet_audit_1.txt
+✓ Bias audit complete!
+  Face blur correlation: 0.771
+  Grayscale correlation: 0.911
+
+[6/6] Aggregating to Brand Level...
+
+============================================================
+BRAND AGGREGATION
+============================================================
+
+Brands: 20
+Total ads: 1000
+Ads per brand (mean): 50.0
+
+Computing aggregations...
+
+Computing bootstrap confidence intervals...
+  Bootstrap samples: 1000
+  Confidence level: 0.95
+
+Computing CIs:   0%|          | 0/20 [00:00<?, ?it/s]
+Computing CIs:  60%|██████    | 12/20 [00:00<00:00, 110.99it/s]
+Computing CIs: 100%|██████████| 20/20 [00:00<00:00, 112.90it/s]
+
+============================================================
+SUMMARY:
+  Total brands: 20
+
+Gender classification:
+gender_class
+neutral    20
+Name: count, dtype: int64
+
+============================================================
+
+✓ Brand aggregation complete:
+  Total brands: 20
+  Gender distribution:
+gender_class
+neutral    20
+Name: count, dtype: int64
+
+Top 10 Feminine Brands (Real Data):
+       brand      mean  count  ci_lower  ci_upper
+15   brand_5  0.013070     50 -0.109652  0.131834
+0    brand_0 -0.045256     50 -0.149931  0.065413
+16   brand_6 -0.055796     50 -0.176295  0.070932
+13   brand_3 -0.084370     50 -0.208368  0.049870
+11  brand_19 -0.093666     50 -0.199786  0.015532
+8   brand_16 -0.126053     50 -0.258131 -0.000701
+6   brand_14 -0.126154     50 -0.245845 -0.014107
+7   brand_15 -0.136743     50 -0.253961 -0.013861
+10  brand_18 -0.149905     50 -0.267163 -0.039431
+9   brand_17 -0.156261     50 -0.258650 -0.057127
+
+Top 10 Masculine Brands (Real Data):
+       brand      mean  count  ci_lower  ci_upper
+19   brand_9 -0.270181     50 -0.382439 -0.161752
+2   brand_10 -0.243214     50 -0.357485 -0.128230
+1    brand_1 -0.225023     50 -0.320886 -0.127458
+14   brand_4 -0.207034     50 -0.306607 -0.112274
+18   brand_8 -0.203223     50 -0.317234 -0.090623
+17   brand_7 -0.189422     50 -0.296194 -0.079909
+3   brand_11 -0.170433     50 -0.287113 -0.052692
+12   brand_2 -0.165945     50 -0.288964 -0.044492
+5   brand_13 -0.161351     50 -0.269769 -0.055414
+4   brand_12 -0.157943     50 -0.273988 -0.043869
+
+Saving Results...
+
+✓ Brand scores saved to results/brand_scores/real_adimagenet_brand_scores_1.csv
+✓ Metadata saved to results/brand_scores/aggregation_metadata.txt
+
+Generating Visualizations...
+✓ Saved to results/visualizations/real_score_distribution_1.png
+✓ Saved to results/visualizations/real_brand_scores_1.png
+✓ Saved to results/visualizations/real_confidence_analysis_1.png
+✓ Saved to results/visualizations/real_sample_predictions_1.png
+
+======================================================================
+REAL ADIMAGENET ANALYSIS COMPLETE!
+======================================================================
+
+📊 Results Summary:
+  • Analyzed: 1000 real advertisements
+  • Brands identified: 20
+  • Mean gender score: -0.148
+  • Feminine brands: 0
+  • Masculine brands: 0
+  • Neutral brands: 20
+
+🔍 Bias Audit:
+  • Face reliance: 0.771 (LOW)
+  • Color reliance: 0.911 (LOW)
+
+📁 Files Generated:
+  • results/predictions/real_adimagenet_predictions.csv
+  • results/brand_scores/real_adimagenet_brand_scores.csv
+  • results/visualizations/real_*.png (4 plots)
+  • results/audit_reports/real_adimagenet_audit.txt
+
+🎓 These are REAL results from actual advertising data!
+======================================================================

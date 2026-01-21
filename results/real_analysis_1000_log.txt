@@ -1,0 +1,38 @@
+/cryptography/Image Analysis Gender Biases Stock Investments/venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+======================================================================
+REAL ADIMAGENET ANALYSIS - ACTUAL ADVERTISING IMAGES
+======================================================================
+
+[1/6] Loading REAL AdImageNet Dataset...
+Loading dataset: PeterBrendan/AdImageNet (split: train)
+✓ Dataset loaded successfully
+  Number of samples: 9003
+✓ AdImageNet loaded successfully!
+
+Dataset Profile:
+
+============================================================
+DATASET PROFILING
+============================================================
+Error loading dataset: 0
+Attempting streaming mode...
+
+[2/6] Initializing CLIP Classifier...
+Loading CLIP model: openai/clip-vit-base-patch32
+Device: cpu
+✓ Model loaded successfully
+Prompts:
+  1. an advertisement for a masculine brand
+  2. an advertisement for a feminine brand
+  3. an advertisement for a gender-neutral brand
+
+[3/6] Processing REAL Advertising Images...
+  Analyzing 1000 real advertisements...
+Traceback (most recent call last):
+  File "/cryptography/Image Analysis Gender Biases Stock Investments/run_real_analysis.py", line 229, in <module>
+    main()
+  File "/cryptography/Image Analysis Gender Biases Stock Investments/run_real_analysis.py", line 65, in main
+    print(f"  (Dataset contains {len(dataset)} total ads)")
+TypeError: object of type 'NoneType' has no len()
